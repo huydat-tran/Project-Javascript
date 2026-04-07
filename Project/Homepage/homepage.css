@@ -1,0 +1,42 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body {
+  font-family: "Roboto", sans-serif;
+  background-color: #f3f4f6;
+}
+
+.nav-color {
+  color: #414d5f;
+}
+.btn-login {
+  background-color: #d4554b;
+  color: white;
+}
+
+.btn-register {
+  background-color: #22c55e;
+  color: white;
+}
+
+.btn-register:hover {
+  color: white;
+}
+.navbar .nav-item {
+  margin-right: 5px;
+}
+
+@media (max-width: 576px) {
+  .btn-login {
+    width: 100%;
+    font-size: 18px;
+    padding: 12px;
+    margin-top: 10px;
+  }
+}
+
+.container-title {
+  margin-top: 100px;
+}

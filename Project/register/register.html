@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Đăng kí</title>
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC"
+      crossorigin="anonymous"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  </head>
+
+  <body class="min-vh-100 flex-column d-flex">
+    <nav class="navbar shadow-lg">
+      <div class="container">
+        <h2 class="navbar-brand fw-bolder">Vocab App</h2>
+        <div>
+          <a href="/index.html">
+            <button class="btn btn-primary px-4" id="login-btn">
+              Login
+            </button></a
+          >
+          <button class="btn btn-register px-4" id="register-btn">
+            Register
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <div class="container d-flex justify-content-center mt-5">
+      <div class="card register-form p-4">
+        <h1 class="text-center mb-4">Register</h1>
+        <form id="form">
+          <div class="mb-3">
+            <label for="register-firstName" class="fs-5 mb-2">First Name</label>
+            <input type="text" class="form-control" id="register-firstName" />
+            <span class="error text-danger" id="error-firstName"></span>
+          </div>
+
+          <div class="mb-3">
+            <label for="register-lastName" class="fs-5 mb-2">Last Name</label>
+            <input type="text" class="form-control" id="register-lastName" />
+            <span class="error text-danger" id="error-lastName"></span>
+          </div>
+
+          <div class="mb-3">
+            <label for="register-email" class="fs-5 mb-2">Email</label>
+            <input type="text" class="form-control" id="register-email" />
+            <span class="error text-danger" id="error-email"></span>
+          </div>
+
+          <div class="mb-3">
+            <label for="register-password" class="fs-5 mb-2">Password</label>
+            <div class="position-relative">
+              <input
+                type="password"
+                class="form-control"
+                id="register-password"
+              />
+              <span class="toggle-password fs-5" data-target="register-password"
+                >🙈</span
+              >
+            </div>
+
+            <span class="error text-danger" id="error-password"></span>
+          </div>
+          <div class="mb-3">
+            <label for="register-confirm" class="fs-5 mb-2"
+              >Confirm Password</label
+            >
+            <div class="position-relative">
+              <input
+                type="password"
+                class="form-control"
+                id="register-confirm"
+              />
+              <span class="toggle-password fs-5" data-target="register-confirm"
+                >🙈</span
+              >
+            </div>
+            <span class="error text-danger" id="error-confirm"></span>
+          </div>
+          <button type="submit" class="btn btn-register form-control">
+            Register
+          </button>
+        </form>
+      </div>
+    </div>
+    <footer class="py-4 mt-auto border-top bg-white">
+      <div class="container text-center">
+        <p class="text-muted mb-0">
+          &copy; 2024 VocabApp. All rights reserved.
+        </p>
+      </div>
+    </footer>
+
+    <script src="auth.js"></script>
+  </body>
+</html>

@@ -1,0 +1,38 @@
+.quiz-container {
+  max-width: 900px;
+  margin: 50px auto;
+}
+
+.quiz-card {
+  border-radius: 12px;
+  padding: 30px;
+}
+
+.option {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 14px;
+  margin-bottom: 12px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.option:hover {
+  background: #f8f9fa;
+}
+
+.option.correct {
+  background: #d4edda;
+  border-color: #28a745;
+}
+
+.option.wrong {
+  background: #f8d7da;
+  border-color: #dc3545;
+}
+
+.bottom-nav {
+  margin-top: 25px;
+  display: flex;
+  justify-content: space-between;
+}

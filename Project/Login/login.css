@@ -1,0 +1,35 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Roboto", sans-serif;
+  background-color: #f3f4f6;
+}
+
+.btn-register {
+  background-color: #22c55e;
+  color: white;
+}
+.register-form {
+  width: 90%;
+  max-width: 600px;
+  padding: 2rem;
+}
+.error {
+  display: block;
+  color: red;
+  font-size: 14px;
+  font-weight: bold;
+  min-height: 1.2em;
+}
+
+#togglePassword {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  cursor: pointer;
+  transform: translateY(-50%);
+}
